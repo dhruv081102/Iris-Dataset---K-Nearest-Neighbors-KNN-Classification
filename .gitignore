@@ -1,0 +1,12 @@
+# virtual env
+venv/
+# python compiled
+__pycache__/
+*.pyc
+# notebook checkpoints
+.ipynb_checkpoints/
+# VS Code
+.vscode/
+# OS files
+.DS_Store
+Thumbs.db
